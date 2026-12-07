@@ -15,10 +15,10 @@ thermal and the two M20 panel variants (dynamic refresh at 120, 110, 100, 90 and
 
 | Repository | Contents |
 |---|---|
-| [redwood-6.18-kernel](https://github.com/suvojeet-sengupta/redwood-6.18-kernel) | The kernel: ACK `android17-6.18` + `-lts` (6.18.39) with Qualcomm's lahaina/yupik platform |
-| [redwood-6.18-modules](https://github.com/suvojeet-sengupta/redwood-6.18-modules) | Vendor and redwood modules, build and bring-up scripts |
+| [redwood-6.18-kernel](https://github.com/Suvkernel/redwood-6.18-kernel) | The kernel: ACK `android17-6.18` + `-lts` (6.18.39) with Qualcomm's lahaina/yupik platform |
+| [redwood-6.18-modules](https://github.com/Suvkernel/redwood-6.18-modules) | Vendor and redwood modules, build and bring-up scripts |
 | **redwood-6.18-devicetrees** (this one) | dtb, dtbo and the status below |
-| [device_xiaomi_redwood-kernel-6.18](https://github.com/suvojeet-sengupta/device_xiaomi_redwood-kernel-6.18) | Ready-made Image, modules, dtb and dtbo for ROM builds |
+| [device_xiaomi_redwood-kernel-6.18](https://github.com/Suvkernel/device_xiaomi_redwood-kernel-6.18) | Ready-made Image, modules, dtb and dtbo for ROM builds |
 | [device_xiaomi_redwood](https://github.com/suvojeet-sengupta/device_xiaomi_redwood/tree/seventeen) | Android device tree, PixelOS 17 (`seventeen`, manifest in `seventeen-setup`) |
 | [device_xiaomi_redwood_clo](https://github.com/suvojeet-sengupta/device_xiaomi_redwood_clo/tree/6.18) | Android device tree, AOSPA (`6.18`, manifest in `6.18-setup`) |
 
